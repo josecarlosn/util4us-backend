@@ -23,7 +23,7 @@ public class Enxoval {
     private String name;
 
     @NotNull(message = "O campo type não pode ser nulo")
-    @Column(name = "name", nullable = false)
+    @Column(name = "type", nullable = false)
     private String type;
 
     @NotNull(message = "O campo quantidade não pode ser nulo")
@@ -37,12 +37,11 @@ public class Enxoval {
     private BigDecimal price;
 
     @NotNull(message = "O campo link não pode ser nulo")
-    @Column(name = "link", nullable = false)
+    @Column(name = "link", nullable = false, length = 2000)
     private String link;
 
-    @Lob
-    @Column(name = "image")
-    private byte[] image;
+    @Column(name = "image", length = 2000)
+    private String image;
 
     @Builder.Default
     @Column(name = "was_purchased", nullable = false)

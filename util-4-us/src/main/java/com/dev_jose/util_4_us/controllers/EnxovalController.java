@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 
 @RestController
-@RequestMapping("/enxoval")
+@RequestMapping("/")
 
 public class EnxovalController {
     private final EnxovalServices enxovalService;
@@ -22,7 +22,7 @@ public class EnxovalController {
     }
 
     @CrossOrigin(origins = "*", allowedHeaders = "*")
-    @GetMapping("tasks")
+    @GetMapping("enxoval")
     List<Enxoval> listTasks(){
         return enxovalService.listEnxovalItems();
     }
